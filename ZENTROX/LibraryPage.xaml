@@ -1,0 +1,13 @@
+<Page
+    x:Class="ZENTROX.LibraryPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Padding="32">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+        <TextBlock Text="ZENTROX" FontSize="32" FontWeight="Bold" />
+        <StackPanel Grid.Row="1" Margin="0,24,0,0" Spacing="12">
+            <TextBlock Text="Библиотека игр" FontSize="22" FontWeight="SemiBold" />
+            <TextBlock Text="Здесь появятся установленные приложения и игровые профили." Opacity="0.75" />
+        </StackPanel>
+    </Grid>
+</Page>

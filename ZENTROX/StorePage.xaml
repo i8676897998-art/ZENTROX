@@ -1,0 +1,11 @@
+<Page
+    x:Class="ZENTROX.StorePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Padding="32">
+        <StackPanel Spacing="12">
+            <TextBlock Text="Магазин" FontSize="32" FontWeight="Bold" />
+            <TextBlock Text="Каталог локальных приложений ZENTROX." Opacity="0.75" />
+        </StackPanel>
+    </Grid>
+</Page>

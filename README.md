@@ -1,13 +1,13 @@
 # ZENTROX
 
-Windows desktop launcher and test center.
+Настольный лаунчер на Windows 11 с интерфейсом WinUI 3.
 
-## Planned features
-- 30–500 FPS limiter
-- Resolution and fullscreen settings
-- Saved profiles
-- Key binding editor
-- Movable control layout
-- Local app library and store
+## Функции
+- Библиотека приложений
+- Магазин
+- Настройки FPS и разрешения
+- Переключатель полноэкранного режима
+- Шаблон для сохранения профиля
 
-Windows + .NET 8 + WinUI 3 are required.
+## Сборка
+Требуются Windows 11, Visual Studio 2022 с компонентом WinUI и .NET 8.
