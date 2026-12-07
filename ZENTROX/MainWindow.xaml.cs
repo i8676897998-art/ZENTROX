@@ -11,6 +11,7 @@ public sealed partial class MainWindow : Window
         Title = "ZENTROX";
         ExtendsContentIntoTitleBar = true;
         SystemBackdrop = new Microsoft.UI.Xaml.Media.MicaBackdrop();
+        ContentFrame.Navigate(typeof(LibraryPage));
     }
 
     private void NavSelectionChanged(NavigationView sender, NavigationViewSelectionChangedEventArgs args)
@@ -20,6 +21,7 @@ public sealed partial class MainWindow : Window
             {
                 "Library" => typeof(LibraryPage),
                 "Store" => typeof(StorePage),
+                "Controls" => typeof(ControlsPage),
                 "Settings" => typeof(SettingsPage),
                 _ => typeof(LibraryPage)
             });

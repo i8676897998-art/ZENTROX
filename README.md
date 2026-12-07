@@ -1,13 +1,12 @@
 # ZENTROX
 
-Настольный лаунчер на Windows 11 с интерфейсом WinUI 3.
+Windows 11 desktop launcher built with WinUI 3.
 
-## Функции
-- Библиотека приложений
-- Магазин
-- Настройки FPS и разрешения
-- Переключатель полноэкранного режима
-- Шаблон для сохранения профиля
+## Current prototype
+- Settings saved as JSON in `%LOCALAPPDATA%\\ZENTROX\\settings.json`.
+- FPS counter counts rendered frames of the ZENTROX UI. It does **not** measure FPS inside external games.
+- Key-binding capture and a draggable control-layout canvas are available under **Управление**.
+- FPS limit and resolution are currently saved profile settings; they do not impose a frame cap or change an external application's display mode.
 
-## Сборка
-Требуются Windows 11, Visual Studio 2022 с компонентом WinUI и .NET 8.
+## Build
+Requires Windows 11, .NET 8 SDK, and Visual Studio 2022 with the Windows App SDK / WinUI 3 workload.

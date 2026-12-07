@@ -1,0 +1,35 @@
+<Page
+    x:Class="ZENTROX.ControlsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer Padding="32">
+        <StackPanel Spacing="18">
+            <TextBlock Text="Управление" FontSize="32" FontWeight="Bold" />
+            <TextBlock Text="Назначьте клавиши и перетаскивайте кнопки мышью. Изменения автоматически сохраняются." TextWrapping="Wrap" Opacity="0.75" />
+            <TextBox x:Name="KeyCaptureBox" Header="Поле захвата клавиш" PlaceholderText="Нажмите «Назначить», затем клавишу" IsReadOnly="True" KeyDown="CaptureKeyDown" />
+            <StackPanel Orientation="Horizontal" Spacing="10">
+                <TextBlock Text="Движение" VerticalAlignment="Center" />
+                <Button x:Name="MoveKey" Content="Назначить" Tag="Move" Click="BeginCapture" />
+                <TextBlock Text="Действие" VerticalAlignment="Center" Margin="18,0,0,0" />
+                <Button x:Name="ActionKey" Content="Назначить" Tag="Action" Click="BeginCapture" />
+                <TextBlock Text="Прицел" VerticalAlignment="Center" Margin="18,0,0,0" />
+                <Button x:Name="AimKey" Content="Назначить" Tag="Aim" Click="BeginCapture" />
+            </StackPanel>
+            <TextBlock x:Name="CaptureStatus" Foreground="#E03A45" TextWrapping="Wrap" />
+            <Border Background="#17191D" CornerRadius="8" Padding="16">
+                <StackPanel Spacing="10">
+                    <TextBlock Text="Редактор расположения" FontSize="20" FontWeight="SemiBold" />
+                    <TextBlock Text="Перемещайте элементы мышью в пределах поля." Opacity="0.7" />
+                    <Border Background="#0D0E11" CornerRadius="6" Height="260" ClipToBounds="True">
+                        <Canvas x:Name="ControlCanvas" Background="Transparent"
+                                PointerMoved="ControlPointerMoved" PointerReleased="ControlPointerReleased">
+                            <Button x:Name="MoveButton" Content="Движение" Tag="Move" PointerPressed="ControlPointerPressed" />
+                            <Button x:Name="ActionButton" Content="Действие" Tag="Action" PointerPressed="ControlPointerPressed" />
+                            <Button x:Name="AimButton" Content="Прицел" Tag="Aim" PointerPressed="ControlPointerPressed" />
+                        </Canvas>
+                    </Border>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

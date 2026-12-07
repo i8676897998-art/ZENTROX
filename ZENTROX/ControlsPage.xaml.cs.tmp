@@ -1,0 +1,9 @@
+using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml.Controls;
+
+namespace ZENTROX;
+
+public sealed partial class ControlsPage : Page
+{
+    // See ControlsPage.xaml.cs for key capture and draggable layout implementation.
+}
